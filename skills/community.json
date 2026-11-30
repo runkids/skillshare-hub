@@ -221,14 +221,6 @@
     ]
   },
   {
-    "name": "flux-2-klein",
-    "description": "Flux 2 Klein skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/flux-2-klein",
-    "tags": [
-      "workflow"
-    ]
-  },
-  {
     "name": "flux-kontext",
     "description": "Flux Kontext skill for AI agent workflows",
     "source": "agentspace-so/runcomfy-agent-skills/flux-kontext",
@@ -313,14 +305,6 @@
     "name": "handoff",
     "description": "handoff skill for AI agent workflows",
     "source": "mattpocock/skills/handoff",
-    "tags": [
-      "workflow"
-    ]
-  },
-  {
-    "name": "happyhorse-1-0",
-    "description": "Happyhorse 1 0 skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/happyhorse-1-0",
     "tags": [
       "workflow"
     ]
@@ -706,6 +690,14 @@
     ]
   },
   {
+    "name": "remotion-elements",
+    "description": "Remotion Elements skill for AI agent workflows",
+    "source": "remotion-dev/skills/remotion-elements",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
     "name": "remotion-interactivity",
     "description": "Remotion Interactivity skill for AI agent workflows",
     "source": "remotion-dev/skills/remotion-interactivity",
@@ -905,6 +897,15 @@
     "source": "101-skills/superpowers/twitter-automation",
     "tags": [
       "workflow"
+    ]
+  },
+  {
+    "name": "ui-design",
+    "description": "Ui Design skill for AI agent workflows",
+    "source": "uxpilot-ai/frontend-design-skill/ui-design",
+    "tags": [
+      "design",
+      "frontend"
     ]
   },
   {
