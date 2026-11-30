@@ -124,10 +124,10 @@ skillshare install <source>
 
 </details>
 
-### Workflow (102)
+### Workflow (103)
 
 <details>
-<summary>Show 102 skills</summary>
+<summary>Show 103 skills</summary>
 
 - [**antfu**](https://github.com/antfu/skills) ![risk-medium](https://img.shields.io/badge/risk-medium-yellow) — Anthony Fu's coding conventions and project setup preferences
 - [**ask-matt**](https://github.com/mattpocock/skills) ![risk-low](https://img.shields.io/badge/risk-low-green) — Ask Matt skill for AI agent workflows
