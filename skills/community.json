@@ -221,22 +221,6 @@
     ]
   },
   {
-    "name": "flux-2-klein",
-    "description": "Flux 2 Klein skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/flux-2-klein",
-    "tags": [
-      "workflow"
-    ]
-  },
-  {
-    "name": "flux-kontext",
-    "description": "Flux Kontext skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/flux-kontext",
-    "tags": [
-      "workflow"
-    ]
-  },
-  {
     "name": "git-guardrails-claude-code",
     "description": "Git Guardrails Claude Code skill for AI agent workflows",
     "source": "mattpocock/skills/git-guardrails-claude-code",
@@ -250,6 +234,14 @@
     "source": "google/agents-cli/google-agents-cli-deploy",
     "tags": [
       "devops"
+    ]
+  },
+  {
+    "name": "google-agents-cli-eval",
+    "description": "Google Agents Cli Eval skill for AI agent workflows",
+    "source": "google/agents-cli/google-agents-cli-eval",
+    "tags": [
+      "agent"
     ]
   },
   {
@@ -274,15 +266,6 @@
     "source": "google/agents-cli/google-agents-cli-scaffold",
     "tags": [
       "agent"
-    ]
-  },
-  {
-    "name": "gpt-image-edit",
-    "description": "Gpt Image Edit skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/gpt-image-edit",
-    "tags": [
-      "ai",
-      "workflow"
     ]
   },
   {
@@ -318,14 +301,6 @@
     ]
   },
   {
-    "name": "happyhorse-1-0",
-    "description": "Happyhorse 1 0 skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/happyhorse-1-0",
-    "tags": [
-      "workflow"
-    ]
-  },
-  {
     "name": "hyperframes",
     "description": "Hyperframes skill for AI agent workflows",
     "source": "heygen-com/hyperframes/hyperframes",
@@ -346,15 +321,6 @@
     "description": "Hyperframes Registry skill for AI agent workflows",
     "source": "heygen-com/hyperframes/hyperframes-registry",
     "tags": [
-      "workflow"
-    ]
-  },
-  {
-    "name": "image-edit",
-    "description": "Image Edit skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/image-edit",
-    "tags": [
-      "ai",
       "workflow"
     ]
   },
@@ -610,14 +576,6 @@
     ]
   },
   {
-    "name": "nano-banana-edit",
-    "description": "Nano Banana Edit skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/nano-banana-edit",
-    "tags": [
-      "workflow"
-    ]
-  },
-  {
     "name": "orca-cli",
     "description": "Orca Cli skill for AI agent workflows",
     "source": "stablyai/orca/orca-cli",
@@ -658,11 +616,27 @@
     ]
   },
   {
+    "name": "prisma-postgres",
+    "description": "Prisma Postgres skill for AI agent workflows",
+    "source": "prisma/skills/prisma-postgres",
+    "tags": [
+      "backend"
+    ]
+  },
+  {
     "name": "prototype",
     "description": "prototype skill for AI agent workflows",
     "source": "mattpocock/skills/prototype",
     "tags": [
       "workflow"
+    ]
+  },
+  {
+    "name": "python-appservice-deploy",
+    "description": "Python Appservice Deploy skill for AI agent workflows",
+    "source": "microsoft/azure-skills/python-appservice-deploy",
+    "tags": [
+      "devops"
     ]
   },
   {
@@ -703,6 +677,14 @@
     "source": "remotion-dev/skills/remotion-docs",
     "tags": [
       "docs"
+    ]
+  },
+  {
+    "name": "remotion-elements",
+    "description": "Remotion Elements skill for AI agent workflows",
+    "source": "remotion-dev/skills/remotion-elements",
+    "tags": [
+      "workflow"
     ]
   },
   {
@@ -799,14 +781,6 @@
     "source": "genmedia-labs/skills/seedance-2-5-image-to-video",
     "tags": [
       "ai",
-      "workflow"
-    ]
-  },
-  {
-    "name": "seedance-v2",
-    "description": "Seedance V2 skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/seedance-v2",
-    "tags": [
       "workflow"
     ]
   },
@@ -930,14 +904,6 @@
     "source": "mattpocock/skills/wait-what",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "name": "wan-2-7",
-    "description": "Wan 2 7 skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/wan-2-7",
-    "tags": [
-      "workflow"
     ]
   },
   {
