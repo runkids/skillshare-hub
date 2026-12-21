@@ -48,6 +48,14 @@
     ]
   },
   {
+    "name": "azure-app-onboard-prereq",
+    "description": "Azure App Onboard Prereq management and best practices",
+    "source": "microsoft/azure-skills/azure-app-onboard-prereq",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
     "name": "azure-cloud-migrate",
     "description": "Azure Cloud Migrate management and best practices",
     "source": "microsoft/github-copilot-for-azure/azure-cloud-migrate",
@@ -216,6 +224,14 @@
     "name": "env-and-assets-bootstrap",
     "description": "Env And Assets Bootstrap skill for AI agent workflows",
     "source": "lllllllama/rigorpilot-skills/env-and-assets-bootstrap",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
+    "name": "figma",
+    "description": "Figma skill for AI agent workflows",
+    "source": "heygen-com/hyperframes/figma",
     "tags": [
       "workflow"
     ]
@@ -632,14 +648,6 @@
     ]
   },
   {
-    "name": "python-appservice-deploy",
-    "description": "Python Appservice Deploy skill for AI agent workflows",
-    "source": "microsoft/azure-skills/python-appservice-deploy",
-    "tags": [
-      "devops"
-    ]
-  },
-  {
     "name": "reddit-automation",
     "description": "Reddit Automation skill for AI agent workflows",
     "source": "flowkit-labs/skills/reddit-automation",
@@ -768,6 +776,22 @@
     ]
   },
   {
+    "name": "retro",
+    "description": "Retro skill for AI agent workflows",
+    "source": "mattpocock/skills/retro",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
+    "name": "reverse-any-video",
+    "description": "Reverse Any Video skill for AI agent workflows",
+    "source": "heygen-com/hyperframes/reverse-any-video",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
     "name": "scaffold-exercises",
     "description": "Scaffold Exercises skill for AI agent workflows",
     "source": "mattpocock/skills/scaffold-exercises",
@@ -788,14 +812,6 @@
     "name": "setup-matt-pocock-skills",
     "description": "Setup Matt Pocock Skills skill for AI agent workflows",
     "source": "mattpocock/skills/setup-matt-pocock-skills",
-    "tags": [
-      "workflow"
-    ]
-  },
-  {
-    "name": "setup-pre-commit",
-    "description": "Setup Pre Commit skill for AI agent workflows",
-    "source": "mattpocock/skills/setup-pre-commit",
     "tags": [
       "workflow"
     ]
