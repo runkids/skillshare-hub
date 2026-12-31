@@ -90,8 +90,8 @@ jobs:
           AUDIT_SARIF: /tmp/audit-results.sarif
         run: |
           ./scripts/audit.sh || echo "audit_failed=true" >> "$GITHUB_OUTPUT"
-          [ -f /tmp/audit-report.md ] && echo "has_report=true" >> "$GITHUB_OUTPUT"
-          [ -f /tmp/audit-results.sarif ] && echo "has_sarif=true" >> "$GITHUB_OUTPUT"
+          if [ -f /tmp/audit-report.md ]; then echo "has_report=true" >> "$GITHUB_OUTPUT"; fi
+          if [ -f /tmp/audit-results.sarif ]; then echo "has_sarif=true" >> "$GITHUB_OUTPUT"; fi
 
       - name: Comment PR with audit results
         if: always() && steps.audit.outputs.has_report == 'true' && github.event_name == 'pull_request'
