@@ -142,7 +142,25 @@ jobs:
     needs: [validate, audit]
     if: github.event_name == 'workflow_dispatch' && startsWith(github.ref_name, 'sync/community-')
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      statuses: write
     steps:
+      # Branch protection does not count the check runs of a dispatched run, so
+      # repeat them as commit statuses. `needs` means both jobs really passed.
+      - name: Report required checks on the PR's commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          for context in validate audit; do
+            gh api -X POST "repos/$REPO/statuses/$HEAD_SHA" -f state=success -f context="$context" \
+              -f description="Passed in the dispatched Validate PR run" -f target_url="$RUN_URL" --silent
+          done
+
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.sha }}
