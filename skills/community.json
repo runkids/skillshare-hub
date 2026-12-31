@@ -16,14 +16,6 @@
     ]
   },
   {
-    "name": "ai-music",
-    "description": "Ai Music skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/ai-music",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "name": "ai-video-generation",
     "description": "Ai Video Generation skill for AI agent workflows",
     "source": "inference-sh-9/skills/ai-video-generation",
@@ -40,9 +32,34 @@
     ]
   },
   {
+    "name": "animation-vocabulary",
+    "description": "Animation Vocabulary skill for AI agent workflows",
+    "source": "emilkowalski/skills/animation-vocabulary",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
+    "name": "apple-design",
+    "description": "Apple Design skill for AI agent workflows",
+    "source": "emilkowalski/skills/apple-design",
+    "tags": [
+      "design",
+      "frontend"
+    ]
+  },
+  {
     "name": "ask-matt",
     "description": "Ask Matt skill for AI agent workflows",
     "source": "mattpocock/skills/ask-matt",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
+    "name": "azure-app-onboard-prereq",
+    "description": "Azure App Onboard Prereq management and best practices",
+    "source": "microsoft/azure-skills/azure-app-onboard-prereq",
     "tags": [
       "workflow"
     ]
@@ -188,6 +205,14 @@
     ]
   },
   {
+    "name": "discover-azure-skills",
+    "description": "Discover Azure Skills skill for AI agent workflows",
+    "source": "microsoft/azure-skills/discover-azure-skills",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
     "name": "domain-modeling",
     "description": "Domain Modeling skill for AI agent workflows",
     "source": "mattpocock/skills/domain-modeling",
@@ -216,6 +241,14 @@
     "name": "env-and-assets-bootstrap",
     "description": "Env And Assets Bootstrap skill for AI agent workflows",
     "source": "lllllllama/rigorpilot-skills/env-and-assets-bootstrap",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
+    "name": "figma",
+    "description": "Figma skill for AI agent workflows",
+    "source": "heygen-com/hyperframes/figma",
     "tags": [
       "workflow"
     ]
@@ -346,6 +379,14 @@
     "name": "implement",
     "description": "Implement skill for AI agent workflows",
     "source": "mattpocock/skills/implement",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
+    "name": "implement-spec",
+    "description": "Implement Spec skill for AI agent workflows",
+    "source": "mattpocock/skills/implement-spec",
     "tags": [
       "workflow"
     ]
@@ -600,6 +641,14 @@
     ]
   },
   {
+    "name": "pr",
+    "description": "Pr skill for AI agent workflows",
+    "source": "mattpocock/skills/pr",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
     "name": "prisma-client-api",
     "description": "Prisma Client Api skill for AI agent workflows",
     "source": "prisma/skills/prisma-client-api",
@@ -616,6 +665,14 @@
     ]
   },
   {
+    "name": "prisma-driver-adapter-implementation",
+    "description": "Prisma Driver Adapter Implementation skill for AI agent workflows",
+    "source": "prisma/skills/prisma-driver-adapter-implementation",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
     "name": "prisma-postgres",
     "description": "Prisma Postgres skill for AI agent workflows",
     "source": "prisma/skills/prisma-postgres",
@@ -624,19 +681,19 @@
     ]
   },
   {
-    "name": "prototype",
-    "description": "prototype skill for AI agent workflows",
-    "source": "mattpocock/skills/prototype",
+    "name": "prisma-upgrade-v7",
+    "description": "Prisma Upgrade V7 skill for AI agent workflows",
+    "source": "prisma/skills/prisma-upgrade-v7",
     "tags": [
       "workflow"
     ]
   },
   {
-    "name": "python-appservice-deploy",
-    "description": "Python Appservice Deploy skill for AI agent workflows",
-    "source": "microsoft/azure-skills/python-appservice-deploy",
+    "name": "prototype",
+    "description": "prototype skill for AI agent workflows",
+    "source": "mattpocock/skills/prototype",
     "tags": [
-      "devops"
+      "workflow"
     ]
   },
   {
@@ -768,6 +825,22 @@
     ]
   },
   {
+    "name": "retro",
+    "description": "Retro skill for AI agent workflows",
+    "source": "mattpocock/skills/retro",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
+    "name": "reverse-any-video",
+    "description": "Reverse Any Video skill for AI agent workflows",
+    "source": "heygen-com/hyperframes/reverse-any-video",
+    "tags": [
+      "workflow"
+    ]
+  },
+  {
     "name": "scaffold-exercises",
     "description": "Scaffold Exercises skill for AI agent workflows",
     "source": "mattpocock/skills/scaffold-exercises",
@@ -788,14 +861,6 @@
     "name": "setup-matt-pocock-skills",
     "description": "Setup Matt Pocock Skills skill for AI agent workflows",
     "source": "mattpocock/skills/setup-matt-pocock-skills",
-    "tags": [
-      "workflow"
-    ]
-  },
-  {
-    "name": "setup-pre-commit",
-    "description": "Setup Pre Commit skill for AI agent workflows",
-    "source": "mattpocock/skills/setup-pre-commit",
     "tags": [
       "workflow"
     ]
@@ -888,14 +953,6 @@
     "tags": [
       "design",
       "frontend"
-    ]
-  },
-  {
-    "name": "video-edit",
-    "description": "Video Edit skill for AI agent workflows",
-    "source": "agentspace-so/runcomfy-agent-skills/video-edit",
-    "tags": [
-      "workflow"
     ]
   },
   {
