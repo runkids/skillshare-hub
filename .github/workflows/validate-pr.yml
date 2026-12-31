@@ -45,12 +45,21 @@ jobs:
           fi
           echo "No duplicates found"
 
+      - name: Take audit scores from the base branch
+        # build.sh keeps the scores already in the hub JSON. In a PR written by
+        # a person those must come from the base branch, never from the PR.
+        if: github.event_name == 'pull_request' && github.event.pull_request.user.login != 'github-actions[bot]'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --depth 1 origin "$BASE_REF"
+          git show FETCH_HEAD:skillshare-hub.json > skillshare-hub.json
+
       - name: Build skillshare-hub.json
         run: ./scripts/build.sh
 
       - name: Auto-commit skillshare-hub.json if changed
-        # A dispatched run checks a bot PR whose hub JSON already carries audit
-        # scores; the plain rebuild would drop them.
+        # Dispatched runs check bot PRs, which already carry a built hub JSON.
         if: github.event_name == 'pull_request'
         run: |
           if ! git diff --quiet --exit-code skillshare-hub.json 2>/dev/null || [ ! -f skillshare-hub.json ]; then
@@ -126,3 +135,38 @@ jobs:
       - name: Fail if audit failed
         if: steps.audit.outputs.audit_failed == 'true'
         run: exit 1
+
+  # Merges low-risk sync PRs. sync-community.yml dispatches this workflow on the
+  # PR's branch, so this job runs once both required checks have passed.
+  auto-merge:
+    needs: [validate, audit]
+    if: github.event_name == 'workflow_dispatch' && startsWith(github.ref_name, 'sync/community-')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+
+      - name: Merge if low risk
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          PR=$(gh pr list --repo "$REPO" --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          if [ -z "$PR" ]; then
+            echo "No open PR for $BRANCH"
+            exit 0
+          fi
+
+          if ! REASONS=$(./scripts/auto-merge-gate.sh origin/main HEAD); then
+            printf 'Not merged automatically, please review:\n\n%s\n' "$REASONS" | tee "$RUNNER_TEMP/hold.md" >> "$GITHUB_STEP_SUMMARY"
+            gh pr comment "$PR" --repo "$REPO" --body-file "$RUNNER_TEMP/hold.md"
+            exit 0
+          fi
+
+          # `sha` makes GitHub refuse the merge if the branch moved after the checks.
+          gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=rebase -f sha="$HEAD_SHA"
+          echo "Merged PR $PR automatically" >> "$GITHUB_STEP_SUMMARY"

@@ -104,10 +104,22 @@ Feel free to introduce new tags if none fit — maintainers may suggest changes 
 ```bash
 make build      # Build skillshare-hub.json from skills/*.json
 make validate   # Validate format and rules
-make test       # Self-check the audit scripts' source parsing
+make test       # Self-check the build, audit and auto-merge scripts
 make audit      # Audit new/changed skills against main
 make ci         # Run validate → test → audit
 ```
+
+## Weekly Sync
+
+Every Monday, CI opens a PR that syncs `skills/` with the skills.sh rankings. It merges by itself once checks pass and `scripts/auto-merge-gate.sh` finds nothing to review:
+
+- every new skill was audited as clean, low or medium risk
+- at most 5 skills were removed
+- no existing skill changed its source
+- at most 5 skills in the catalog have no audit score
+- only `skills/*.json`, `skillshare-hub.json` and `README.md` changed
+
+Otherwise the PR stays open with a comment listing the reasons.
 
 ## Using Skills from the Hub
 
