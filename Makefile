@@ -9,7 +9,7 @@ format: ## Sort each skills/*.json by name
 validate: ## Validate skills/*.json format and rules
 	@./scripts/validate.sh
 
-test: ## Self-check the audit scripts' source parsing
+test: ## Self-check the build, audit and auto-merge scripts
 	@./scripts/test-scripts.sh
 
 audit: ## Audit new/changed skills against main

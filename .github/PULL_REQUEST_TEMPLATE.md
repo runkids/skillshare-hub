@@ -1,20 +1,11 @@
+<!-- This hub lists skills from the skills.sh rankings only. Self-submitted skills are not accepted (see CONTRIBUTING.md). -->
+
 ## What
 
-<!-- Brief description of the change -->
-
-## Skill Entry
-
-<!-- If adding/updating a skill, paste your JSON entry here -->
-
-```json
-
-```
+<!-- What changes, and why -->
 
 ## Checklist
 
-- [ ] Added entry to the correct `skills/*.json` category file (see [CONTRIBUTING.md](../CONTRIBUTING.md#categories))
-- [ ] `name` is lowercase with hyphens only
-- [ ] `description` is a clear one-liner
-- [ ] `source` repo is publicly accessible and contains a valid `SKILL.md`
-- [ ] No duplicate skill name in the hub
-- [ ] Tags are 1-3 lowercase words (see [CONTRIBUTING.md](../CONTRIBUTING.md#tags))
+- [ ] This PR does not add my own skill
+- [ ] `make validate test` passes
+- [ ] `skillshare-hub.json` is not edited by hand

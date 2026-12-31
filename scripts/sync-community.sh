@@ -462,7 +462,7 @@ echo "Synced: $validated_count added, $removed_count removed"
 if [ -n "$SUMMARY_FILE" ]; then
   {
     echo "## Summary"
-    echo "Automated sync from skills.sh (all-time top $TOP_N + trending (24h) top $TRENDING_N) with audit scores and catalog update. **Please review before merging.**"
+    echo "Automated sync from skills.sh (all-time top $TOP_N + trending (24h) top $TRENDING_N) with audit scores and catalog update. Low-risk syncs merge automatically once checks pass; otherwise a comment says what to review."
     echo ""
     echo "### Added ($validated_count)"
     echo "$validated_skills" | jq -r '.[] | "- `\(.name)` — `\(.source)` (\(.signal))"'

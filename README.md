@@ -369,30 +369,11 @@ skillshare install <source>
 
 <!-- CATALOG:END -->
 
-## Share Your Skill
+## What Gets Listed
 
-Built a useful skill? Share it with the community! Adding your skill to this hub makes it discoverable by all skillshare users — via CLI, Web UI, or direct install.
+This hub lists widely used skills only, picked from the [skills.sh](https://skills.sh/) rankings by a weekly sync. **Self-submitted skills are not accepted.** A skill that makes it into the rankings is considered automatically.
 
-### How to Submit
-
-1. Fork this repo
-2. Add your skill entry to the appropriate `skills/*.json` category file:
-   ```json
-   {
-     "name": "my-skill",
-     "description": "One-line description of what the skill does",
-     "source": "your-username/your-repo",
-     "tags": ["relevant", "tags"]
-   }
-   ```
-3. Open a Pull Request
-
-CI will automatically:
-- Validate JSON format, required fields, and naming conventions
-- Clone your skill repo and run `skillshare audit` (security scan)
-- Post audit results as a PR comment
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for full guidelines.
+To publish your own skills, [build your own hub](#build-your-organizations-hub). Fixes to existing entries are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Schema
 
@@ -433,7 +414,7 @@ This hub runs three automated workflows:
 |----------|---------|--------------|
 | **Validate PR** | Pull request | Validates schema, runs `skillshare audit`, posts results as PR comment |
 | **Update Index** | Push to main / manual | Builds hub JSON, audits all skills, generates README catalog, opens a PR |
-| **Sync Community** | Weekly (Mondays) / manual | Adds the top 200 and trending skills from [skills.sh](https://skills.sh/), prunes entries whose source is gone or that left the ranking and went stale, opens a PR listing every addition and removal |
+| **Sync Community** | Weekly (Mondays) / manual | Adds the top 200 and trending skills from [skills.sh](https://skills.sh/), prunes entries whose source is gone or that left the ranking and went stale, opens a PR listing every addition and removal, and merges it when it is low risk |
 
 ## Build Your Organization's Hub
 
@@ -564,7 +545,7 @@ This repo's automation runs on GitHub Actions (`.github/workflows/`). On another
 
 - [skillshare documentation](https://skillshare.runkids.cc/docs) — full CLI reference and guides
 - [Hub Index guide](https://skillshare.runkids.cc/docs/how-to/sharing/hub-index) — create and manage hub indexes
-- [CONTRIBUTING.md](CONTRIBUTING.md) — how to submit a skill
+- [CONTRIBUTING.md](CONTRIBUTING.md) — what gets listed and how to fix an entry
 
 ## License
 
